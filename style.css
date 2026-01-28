@@ -1,0 +1,44 @@
+/* إعدادات عامة */
+Html {
+    Scroll-behavior: smooth; /* التمرير السلس */
+}
+
+Body {
+    Transition: background 0.4s;
+}
+
+/* 2. تصميم الواجهة الرئيسية */
+.hero-section {
+    Height: 70vh;
+    Background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://Images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1470&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 4. تأثيرات Hover على الكروت */
+.card-item {
+    Transition: 0.3s;
+    Border: 1px solid #ddd;
+    Border-radius: 10px;
+    Overflow: hidden;
+    Cursor: pointer;
+}
+
+.card-item:hover {
+    Transform: scale(1.05); /* تكبير عند المرور */
+    Box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ميزة لرفع المستوى: الوضع المظلم */
+Body.dark-mode {
+    Background-color: #222;
+    Color: white;
+}
+.dark-mode .bg-light {
+    Background-color: #333 !important;
+}
+.dark-mode .card-item {
+    Background-color: #444;
+}
+
